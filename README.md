@@ -136,7 +136,7 @@ project/
 
 ---
 
-#Future Goal
+# Future Goal
 
 Transform this project into a **complete data analytics pipeline** combining:
 
@@ -147,9 +147,9 @@ Transform this project into a **complete data analytics pipeline** combining:
 
 ---
 
-#Status
+# Status
 
-✔ Version 1 Completed
-🚧 Versions 2–5 In Progress
+ Version 1 Completed
+ Versions 2–5 In Progress
 
 ---
